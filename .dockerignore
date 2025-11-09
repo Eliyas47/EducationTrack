@@ -1,0 +1,69 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+env/
+ENV/
+myvenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Database
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# Django
+staticfiles_build/
+logs/
+
+# Dependencies
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+.tox/
+.coverage
+.coverage.*
+
+# Documentation
+docs/_build/
+site/
+
+# Everything else
+README.md
+LICENSE
+Makefile
