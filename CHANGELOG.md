@@ -2,6 +2,21 @@
 
 All notable changes to the EduTrack project are documented in this file.
 
+## [2.1.0] - 2026-03-10
+
+### Deployment Readiness
+
+- Added a dedicated `/health/` endpoint for Docker and load balancers
+- Finalized Docker and Nginx integration for production delivery
+- Improved API and web routing consistency
+- Verified security and environment-based configuration
+
+### Project Polish
+
+- Refined documentation for installation and deployment
+- Confirmed logging and audit-trail behavior
+- Stabilized form validation and REST API responses
+
 ## [2.0.0] - 2024-01-15
 
 ### Major Improvements 🎯
